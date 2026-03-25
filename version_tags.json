@@ -1,0 +1,20 @@
+[
+  {
+    "version": "0.0.2 Core Mods",
+    "created_at": "2026-03-25T04:00:22.2470861Z",
+    "notes": null,
+    "mod_snapshot": [],
+    "resourcepack_snapshot": [],
+    "datapack_snapshot": [],
+    "shaderpack_snapshot": []
+  },
+  {
+    "version": "0.01",
+    "created_at": "2026-03-25T03:55:22.1677681Z",
+    "notes": "Initial Addition of first set of Mods",
+    "mod_snapshot": [],
+    "resourcepack_snapshot": [],
+    "datapack_snapshot": [],
+    "shaderpack_snapshot": []
+  }
+]
